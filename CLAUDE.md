@@ -1,4 +1,3 @@
-# Xpert Cold Start Challenge — Project Rules
 
 ## Context
 Pipeline that reads one person's (sender id "ME") WhatsApp export and writes output.json:
