@@ -1,7 +1,3 @@
-# Cold Start: starter kit
-
-The challenge is on https://goals.xpert.chat/w/intern. Read it first. This kit gets you running
-before the real data arrives.
 
 ## What's here
 
